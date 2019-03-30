@@ -1,4 +1,5 @@
 When using SmartBreadcrumbs, you must have a single default page annotated with `DefaultBreadcrumb`.  
+This will act as your default page and will always be rendered on the breadcrumbs (first item).
 
 **Razor Page**
 ```cs
